@@ -1,0 +1,171 @@
+/*    
+author : Pratheek P;
+Theme: Food Order Website Admin;
+version:1.0;
+
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper{
+    
+    padding: 1%;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.text-center{
+    text-align: center;
+}
+
+
+
+/* css for menu      */
+
+.tbl-full{
+    
+    width: 100%;
+}
+table tr td{
+    padding: 1%;
+}
+
+
+
+
+
+.btn-primary{
+    background-color: #1e90ff;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary:hover{
+    background-color: #ff4757;
+
+}
+
+
+.btn-secondary{
+    background-color: green;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-secondary:hover{
+    background-color: #ff4757;
+
+}
+
+.btn-danger{
+    background-color: goldenrod;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-secdanger:hover{
+    background-color: #ff4757;
+
+}
+
+
+
+table tr th{
+    border-bottom: 1px solid black;
+    padding: 1%;
+    text-align: left;
+}
+
+
+.menu{
+    border-bottom: 1px solid gray;
+}
+
+
+
+
+.menu{
+    text-align: center;
+}
+.menu ul{
+    list-style: none;
+    color: white';
+}
+
+.menu ul li{
+    display: inline;
+    padding: 17px;
+}
+
+.menu ul li  a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #2f3542;
+}
+
+.menu ul li a:hover{
+    color: #ff4757;
+
+
+}
+
+/*  Css for menu content */
+
+.main-content{
+    
+    background-color: #f1f2f6;
+    padding: 3% 0;
+
+}
+
+.col-4{
+    
+    background-color: white;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+    width: 18%;
+
+}
+
+.clearfix{
+    float: none;
+    clear: both;
+}
+
+.tbl-30{
+    width: 30%;
+}
+
+.p{
+    color: greenyellow
+}
+
+.q{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+/* CSS for Footer  */
+.footer{
+    background-color: #ff7f50;
+    color: white;
+
+}
